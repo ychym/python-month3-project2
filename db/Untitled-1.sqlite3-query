@@ -1,0 +1,9 @@
+-- database: ./student_db.db
+
+SELECT * FROM students;
+
+INSERT INTO students (name, phone_number) VALUES ('Ai', "0770112255");
+INSERT INTO students (name, phone_number) VALUES ('ALi', 0662451245),('Nur', 0996457812);
+UPDATE students SET name = 'Alia' WHERE id = 2;
+DELETE FROM students WHERE id = 1;
+
